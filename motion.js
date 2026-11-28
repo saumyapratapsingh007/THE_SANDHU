@@ -140,7 +140,7 @@
       if (!label.querySelector(".counter")) prepareNumbers(label);
     }).observe(label,{childList:true});
   }
-  const panels = document.querySelectorAll(".paper h2,.metrics article,.twins,.bar,figure,blockquote,.played");
+  const panels = document.querySelectorAll(".paper h2,.metrics article,.twins,.bar,figure,blockquote,.played,.collaboration-list li");
   const replay = new IntersectionObserver(entries=>{
     for(const entry of entries) entry.target.classList.toggle("on-screen",entry.isIntersecting);
   },{rootMargin:"-6% 0px -6% 0px"});
